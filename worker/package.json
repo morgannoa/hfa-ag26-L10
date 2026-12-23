@@ -1,0 +1,6 @@
+{
+  "name": "hfa-ag26-api",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}

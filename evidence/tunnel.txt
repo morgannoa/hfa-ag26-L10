@@ -1,0 +1,4 @@
+address:       https://cite-marilyn-meanwhile-cocktail.trycloudflare.com
+tunnel open:   2026-12-23 12:25:02  HTTP 200
+tunnel closed: 2026-12-23 12:25:08  HTTP 530
+local page:    2026-12-23 12:25:08  HTTP 200  (still running on the computer)

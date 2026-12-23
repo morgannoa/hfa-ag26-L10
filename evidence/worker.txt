@@ -1,0 +1,22 @@
+GET https://hfa-ag26-api.hfa-ag26-api.workers.dev/   (2026-12-23 12:29:30)
+HTTP/2 200 
+date: Wed, 23 Dec 2026 10:29:30 GMT
+content-type: application/json; charset=utf-8
+content-length: 161
+access-control-allow-origin: *
+cache-control: no-store
+access-control-allow-methods: GET, HEAD, OPTIONS
+x-content-type-options: nosniff
+server: cloudflare
+
+{
+  "ok": true,
+  "message": "שלום מהשרת של נועה!",
+  "time": "2026-12-23T10:29:30.332Z",
+  "datacenter": "FRA",
+  "server": "Cloudflare Worker"
+}
+
+GET /nope:  404
+POST /:     405
+OPTIONS /:  204
