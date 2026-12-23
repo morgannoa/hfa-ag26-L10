@@ -111,11 +111,3 @@ cd .. && npx wrangler pages deploy site --project-name noa-morgan --branch main
 python3 -m http.server 8789 --bind 127.0.0.1 --directory local-page
 cloudflared tunnel --url http://127.0.0.1:8789
 ```
-
-<div dir="rtl">
-
-## איך נבנה
-
-העבודה נעשתה בשיטת Vibe Coding עם Claude Code: הסוכן כתב את הקוד ואת המסמך הזה, פרס, בדק וצילם את המסכים מהמחשב.
-
-</div>
